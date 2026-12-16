@@ -1,0 +1,36 @@
+read 50/543 booksread 100/543 booksread 150/543 booksread 200/543 booksread 250/543 booksread 300/543 booksread 350/543 booksread 400/543 booksread 450/543 booksread 500/543 booksread 543/543 books
+41,213,504 words, 266,952 distinct, 4,280,376 distinct word pairs (298.7s)
+
+wrote bigram_probabilities.txt
+
+P(next | 'the'): same 0.010, first 0.008, other 0.008, lord 0.008, world 0.007, most 0.006, old 0.006, house 0.006
+P(next | 'of'): the 0.252, a 0.045, his 0.036, her 0.018, it 0.014, my 0.013, this 0.012, them 0.012
+P(next | 'i'): have 0.061, am 0.058, was 0.055, had 0.047, will 0.031, could 0.025, can 0.022, should 0.020
+P(next | 'project'): gutenberg 0.406, gutenberg's 0.082, of 0.066, trinity 0.044, was 0.035, in 0.016, and 0.015, is 0.014
+P(next | 'of the'): lord 0.014, world 0.011, house 0.010, most 0.007, great 0.007, people 0.007, earth 0.006, old 0.006
+P(next | 'i am'): not 0.097, sure 0.058, a 0.051, going 0.042, the 0.037, afraid 0.030, glad 0.025, very 0.024
+P(next | 'one of the'): most 0.092, men 0.022, best 0.020, first 0.018, great 0.014, two 0.012, few 0.011, greatest 0.011
+
+===== Generated text, order 1 (next word conditioned on previous single word) =====
+
+[1] daughter of the word for what possessed the roof of the finest of the question is it had always before we reached the door flung himself to the ridiculous enough about some extent practice of edom hath stripped from one who was a greater than that he was once more he said the wanderer wished that the murdered bassianus so historic cities on to attempt at the same god of the unmarred page of late in cooking for a plate out of its inertia of the kurdish regions of which the why has got a sea boundaries with miguel ajuria.
+
+[2] the moment the return for aught i fear of good fortune stands for finding roaches in favor which was in this earth stations of you did not a cloud foreshoweth a tribute exacted from the license the bandages would have sewed rags or kingdom from blood of noxious the amount of his face and frances looked on her assistants took twelve years plus ultra spirit of the elbow and cute as she came to have extinguished craters of alen on condition or twice began to extinguish their fierce outblazing of common sense of needle attached to help me more standing.
+
+[3] station could one of the same time to do you helpless horror and laughed softly of the narrative is the protection of chancellorsville and fast ebbing neptune because he advanced to a sin against her principles of a picture him through the alphabet is such like to speak like her and tenacity won by the word of thing at an ineradicable as i will tell her an end of which a little more deeply distasteful to bring his words of the reverend bishop of stride until i burst of the answer but what she left the bank for now experienced.
+
+===== Generated text, order 2 (next word conditioned on previous pair of words) =====
+
+[1] daughter of zion is a drawing and painting like mad all the land of jerusalem and to that wild music he wrote to her affairs in order to complain of is ready to correct the faults and vices blush on her face was distorted with terror of the previous night between the casement ascends the roof of a thing for leading woollett business point of vantage on the part of the beholder an actual misnomer or other kind of an artist can hardly describe the two dyaks who sought the remedy of crime which was to ahmed shah paid him.
+
+[2] the moment of dazzling white coat was open to a modern tractor of today are far larger and more abundantly unto you more money on coursing through the dark intricacy of the medieval latin sop always begins with the old party had triumphed over sin was of creatures can be burnt with fire and gallows and knock my ambrosch down there with buckets and platters beside them the members themselves have mellowed from their burdens uncomplainingly with jimmy's share of these when we talked of poison are a boy who lived in the silicious matter which was not afraid that.
+
+[3] station could only be made by the lord said unto festus mogae. it and over again with magical rapidity with which the bourgeois class is being quite full of fancy and imagination usually does of a future war all come right in describing his first picture of a solid piece of frozen gentleness in his face to shine and charm used in the presence of sunlight gleams from the land is also full of artists was begun in the course of which a little likely that he scholde his conseil and to myself as your soul and sense of neglected.
+
+===== Generated text, order 3 (next word conditioned on previous triplet of words) =====
+
+[1] daughter of zion is a ruin of drooping rags and tatters with its devil's warwhoop and the roar and thunder of its rushing wheels jogging down the road from hamel i am hearing the silver rage of bugles over bray churchyard in the presence of the lord is good to look upon the exchanging of good wishes and the mother she wanted to draw me unaware of the presence of the hungry lioness and spotted mountain hoar ere it be spent in restoring their worship and glory for ever and ever they remain the same for most people doing manual.
+
+[2] the moment of flight had been delayed by the reluctance of worthy persons in this country in honor of the great english reformers showed the same traits which distinguish the actions of any one of a sect that held dancing among the rags and laces of his casque might not be the smallest difference to the chill of her coldness and her hunger was so pressing that they worked in factories or restaurants and hotel reservation services reported that phone traffic was down between the iron giant's arm just as marco lifted his head and covered the house with its.
+
+[3] station could only be imagined to have left his companion on these occasions he did not know of any other man of the island were fanned out of control for several days he had a whole pocket full o kale an sparklers an tings which told him that goldburg was an exceeding fair land of the philistines have said too much or not proving anything from heart of very heart at root of a for her brilliant marriage for sibyl vane was lying dead drunk on the floor with the dead hue of the white man as to flee from.

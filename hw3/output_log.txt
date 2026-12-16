@@ -1,0 +1,45 @@
+8-3-8 autoencoder, 59 parameters, lr=0.5, seed=0
+gradient check (max |autodiff - numeric|): 2.82e-11
+
+epoch      1  loss 6.208324  wrong patterns 8
+epoch    500  loss 1.183156  wrong patterns 4
+epoch   1000  loss 0.611044  wrong patterns 1
+epoch   1500  loss 0.364269  wrong patterns 0
+epoch   2000  loss 0.245323  wrong patterns 0
+epoch   2500  loss 0.182541  wrong patterns 0
+epoch   3000  loss 0.144657  wrong patterns 0
+epoch   3500  loss 0.119508  wrong patterns 0
+epoch   4000  loss 0.101654  wrong patterns 0
+epoch   4500  loss 0.088347  wrong patterns 0
+epoch   5000  loss 0.078054  wrong patterns 0
+epoch   5500  loss 0.069861  wrong patterns 0
+epoch   6000  loss 0.063189  wrong patterns 0
+epoch   6500  loss 0.057654  wrong patterns 0
+epoch   7000  loss 0.052991  wrong patterns 0
+epoch   7369  loss 0.049996  wrong patterns 0
+
+Converged after 7369 epochs.
+
+input      -> output     (raw output values)
+00000001 -> 00000001  OK   0.023 0.000 0.000 0.000 0.007 0.000 0.007 0.969
+00000010 -> 00000010  OK   0.001 0.000 0.000 0.017 0.000 0.004 0.980 0.019
+00000100 -> 00000100  OK   0.000 0.000 0.007 0.000 0.007 0.987 0.006 0.001
+00001000 -> 00001000  OK   0.000 0.013 0.000 0.000 0.978 0.003 0.000 0.018
+00010000 -> 00010000  OK   0.008 0.000 0.004 0.976 0.000 0.000 0.010 0.000
+00100000 -> 00100000  OK   0.000 0.010 0.984 0.013 0.000 0.005 0.000 0.000
+01000000 -> 01000000  OK   0.009 0.977 0.006 0.000 0.011 0.000 0.000 0.000
+10000000 -> 10000000  OK   0.970 0.007 0.000 0.002 0.000 0.000 0.000 0.000
+
+All 8 reproduced correctly: True
+
+Encoder only (last layer cut away): 8-bit input -> 3-bit code
+00000001 -> 101   (hidden: 0.768, 0.002, 0.738)
+00000010 -> 100   (hidden: 0.985, 0.221, 0.006)
+00000100 -> 000   (hidden: 0.020, 0.027, 0.008)
+00001000 -> 001   (hidden: 0.003, 0.202, 0.962)
+00010000 -> 110   (hidden: 0.973, 0.997, 0.005)
+00100000 -> 010   (hidden: 0.005, 0.951, 0.028)
+01000000 -> 011   (hidden: 0.036, 0.996, 0.988)
+10000000 -> 111   (hidden: 0.994, 0.817, 0.995)
+
+Distinct 3-bit codes: 8 / 8

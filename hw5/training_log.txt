@@ -1,0 +1,44 @@
+Counting pre-tokens in ../data/gutenberg ...
+  read 100/543 files, 49.0M chars, 145461 unique pre-tokens  read 200/543 files, 99.9M chars, 256768 unique pre-tokens  read 300/543 files, 147.4M chars, 363257 unique pre-tokens  read 400/543 files, 183.9M chars, 397204 unique pre-tokens  read 500/543 files, 226.1M chars, 425270 unique pre-tokens  read 543/543 files, 247.7M chars, 439659 unique pre-tokens
+543 files, 247.7M characters, 61.0M pre-tokens (439659 unique)
+Training BPE to vocab size 8000 ...
+  merge      1/7744: 'Ġ' + 't' -> 'Ġt'  (count 5303781, 0.1s)
+  merge      2/7744: 'h' + 'e' -> 'he'  (count 4946654, 0.2s)
+  merge      3/7744: 'Ġ' + 'a' -> 'Ġa'  (count 3891643, 0.3s)
+  merge      4/7744: 'i' + 'n' -> 'in'  (count 3026476, 1.0s)
+  merge      5/7744: 'Ġt' + 'he' -> 'Ġthe'  (count 2627578, 1.0s)
+  merge      6/7744: 'Ġ' + 's' -> 'Ġs'  (count 2384524, 1.2s)
+  merge      7/7744: 'Ġ' + 'w' -> 'Ġw'  (count 2329226, 1.2s)
+  merge      8/7744: 'r' + 'e' -> 're'  (count 2311460, 1.5s)
+  merge      9/7744: 'Ġ' + 'o' -> 'Ġo'  (count 2279753, 1.6s)
+  merge     10/7744: 'n' + 'd' -> 'nd'  (count 2078018, 1.7s)
+  merge    500/7744: 'Ġl' + 'ong' -> 'Ġlong'  (count 43090, 27.0s)
+  merge   1000/7744: 'Ġb' + 'oy' -> 'Ġboy'  (count 16448, 31.0s)
+  merge   1500/7744: 'Ġwh' + 'y' -> 'Ġwhy'  (count 9747, 34.2s)
+  merge   2000/7744: 'Ġhe' + 'aven' -> 'Ġheaven'  (count 6576, 35.6s)
+  merge   2500/7744: 'Ġbes' + 'ide' -> 'Ġbeside'  (count 4882, 36.8s)
+  merge   3000/7744: 'k' + 'now' -> 'know'  (count 3898, 37.7s)
+  merge   3500/7744: '6' + '05' -> '605'  (count 3414, 38.9s)
+  merge   4000/7744: 'n' + 'ce' -> 'nce'  (count 3167, 39.2s)
+  merge   4500/7744: 'Ġmeet' + 'ing' -> 'Ġmeeting'  (count 2691, 39.7s)
+  merge   5000/7744: 'Ġas' + 'le' -> 'Ġasle'  (count 2262, 40.6s)
+  merge   5500/7744: 'ĠTh' + 'or' -> 'ĠThor'  (count 1947, 41.2s)
+  merge   6000/7744: 'Ġque' + 'en' -> 'Ġqueen'  (count 1710, 41.8s)
+  merge   6500/7744: 'Ġc' + 'ave' -> 'Ġcave'  (count 1495, 42.3s)
+  merge   7000/7744: 'ĠPer' + 'cent' -> 'ĠPercent'  (count 1320, 42.8s)
+  merge   7500/7744: 'ri' + 'an' -> 'rian'  (count 1193, 43.2s)
+Saved merges.txt, vocab.json, vocab.txt to model/  (total 52.1s)
+
+=== encode / decode demo ===
+text   : 'It was the best of times, it was the worst of times, it was the age of wisdom...'
+tokens : ['It', ' was', ' the', ' best', ' of', ' times', ',', ' it', ' was', ' the', ' worst', ' of', ' times', ',', ' it', ' was', ' the', ' age', ' of', ' wisdom', '...']
+ids    : [891, 323, 260, 1381, 278, 1725, 44, 329, 323, 260, 5287, 278, 1725, 44, 329, 323, 260, 1807, 278, 5538, 2134]
+decoded: 'It was the best of times, it was the worst of times, it was the age of wisdom...'   round-trip OK: True
+         80 bytes -> 21 tokens
+
+text   : 'Mr. Darcy walked 1,250 miles to Pemberley in 1813! Ünïcödé works too: naïve café 東京.'
+tokens : ['M', 'r', '.', ' Dar', 'cy', ' walked', ' 1', ',', '250', ' miles', ' to', ' P', 'ember', 'ley', ' in', ' 1', '81', '3', '!', ' ', '�', '�', 'n', '�', '�', 'c', '�', '�', 'd', 'é', ' work', 's', ' too', ':', ' n', 'a', '�', '�', 've', ' ca', 'f', 'é', ' ', '�', '�', '�', '�', '�', '�', '.']
+ids    : [77, 114, 46, 7652, 1054, 2339, 391, 44, 3342, 3002, 284, 433, 1504, 2029, 293, 391, 922, 51, 33, 32, 195, 156, 110, 195, 175, 99, 195, 182, 100, 2819, 879, 115, 1158, 58, 297, 97, 195, 175, 310, 2010, 102, 2819, 32, 230, 157, 177, 228, 186, 172, 46]
+decoded: 'Mr. Darcy walked 1,250 miles to Pemberley in 1813! Ünïcödé works too: naïve café 東京.'   round-trip OK: True
+         94 bytes -> 50 tokens
+
