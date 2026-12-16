@@ -1,0 +1,39 @@
+569 samples (212 malignant, 357 benign)
+train=455  test=114
+features: radius_mean, texture_mean, concave_points_mean
+
+random init: w=[-0.0144, -0.0173, -0.0111]  b=0.0702
+
+Training (batch gradient descent, lr=0.1, epochs=1000):
+  epoch     0  loss=0.7168  train acc=0.3099
+  epoch   100  loss=0.2073  train acc=0.9473
+  epoch   200  loss=0.1691  train acc=0.9495
+  epoch   300  loss=0.1545  train acc=0.9516
+  epoch   400  loss=0.1467  train acc=0.9538
+  epoch   500  loss=0.1419  train acc=0.9516
+  epoch   600  loss=0.1386  train acc=0.9516
+  epoch   700  loss=0.1363  train acc=0.9516
+  epoch   800  loss=0.1345  train acc=0.9516
+  epoch   900  loss=0.1332  train acc=0.9495
+  epoch  1000  loss=0.1322  train acc=0.9473
+
+Learned parameters (on standardised features):
+  w[radius_mean] = +2.1198
+  w[texture_mean] = +1.2726
+  w[concave_points_mean] = +3.0484
+  b = -0.9189
+
+First 10 test samples:
+  P(malignant)=0.0021  pred=benign     true=benign    ok
+  P(malignant)=0.2901  pred=benign     true=malignant XX
+  P(malignant)=0.1157  pred=benign     true=benign    ok
+  P(malignant)=0.0855  pred=benign     true=malignant XX
+  P(malignant)=0.1441  pred=benign     true=malignant XX
+  P(malignant)=0.0008  pred=benign     true=benign    ok
+  P(malignant)=0.9798  pred=malignant  true=malignant ok
+  P(malignant)=0.1465  pred=benign     true=benign    ok
+  P(malignant)=1.0000  pred=malignant  true=malignant ok
+  P(malignant)=0.2370  pred=benign     true=malignant XX
+
+Test accuracy: 0.9035  (103/114)
+Confusion: TP=44 FP=4 TN=59 FN=7

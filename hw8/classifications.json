@@ -1,0 +1,82 @@
+[
+  {
+    "path": "../data/gutenberg/1.txt",
+    "category": "history"
+  },
+  {
+    "path": "../data/gutenberg/2.txt",
+    "category": "history"
+  },
+  {
+    "path": "../data/gutenberg/3.txt",
+    "category": "politics_economics"
+  },
+  {
+    "path": "../data/gutenberg/5.txt",
+    "category": "history"
+  },
+  {
+    "path": "../data/gutenberg/6.txt",
+    "category": "philosophy_religion"
+  },
+  {
+    "path": "../data/gutenberg/7.txt",
+    "category": "history"
+  },
+  {
+    "path": "../data/gutenberg/8.txt",
+    "category": "drama"
+  },
+  {
+    "path": "../data/gutenberg/9.txt",
+    "category": "politics_economics"
+  },
+  {
+    "path": "../data/gutenberg/10.txt",
+    "category": "history"
+  },
+  {
+    "path": "../data/gutenberg/11.txt",
+    "category": "fiction"
+  },
+  {
+    "path": "../data/gutenberg/12.txt",
+    "category": "drama"
+  },
+  {
+    "path": "../data/gutenberg/13.txt",
+    "category": "fiction"
+  },
+  {
+    "path": "../data/gutenberg/14.txt",
+    "category": "history"
+  },
+  {
+    "path": "../data/gutenberg/15.txt",
+    "category": "fiction"
+  },
+  {
+    "path": "../data/gutenberg/16.txt",
+    "category": "fiction"
+  },
+  {
+    "path": "../data/gutenberg/17.txt",
+    "category": "history"
+  },
+  {
+    "path": "../data/gutenberg/18.txt",
+    "category": "politics_economics"
+  },
+  {
+    "path": "../data/gutenberg/19.txt",
+    "category": "fiction"
+  },
+  {
+    "path": "../data/gutenberg/20.txt",
+    "category": "poetry"
+  },
+  {
+    "path": "../data/gutenberg/21.txt",
+    "category": "children"
+  }
+]

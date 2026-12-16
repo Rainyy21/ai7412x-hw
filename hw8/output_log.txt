@@ -1,0 +1,31 @@
+model=qwen2.5:3b  documents=20  already done=0
+[1/20] ../data/gutenberg/1.txt      history               52.6s  | The United States Declaration of Independence was 
+[2/20] ../data/gutenberg/2.txt      history               46.2s  | The United States Bill of Rights.
+[3/20] ../data/gutenberg/3.txt      politics_economics     4.0s  | JFK's Inaugural Address, January 20, 1961, 12:11 E
+[4/20] ../data/gutenberg/5.txt      history               40.2s  | All of the original Project Gutenberg Etexts from 
+[5/20] ../data/gutenberg/6.txt      philosophy_religion    4.4s  | Give Me Liberty Or Give Me Death
+[6/20] ../data/gutenberg/7.txt      history                3.0s  | The Mayflower Compact
+[7/20] ../data/gutenberg/8.txt      drama                 43.4s  | All of the original Project Gutenberg Etexts from 
+[8/20] ../data/gutenberg/9.txt      politics_economics     3.2s  | Lincoln’s First Inaugural Address
+[9/20] ../data/gutenberg/10.txt     history               53.9s  | The Old Testament of the King James Version of the
+[10/20] ../data/gutenberg/11.txt     fiction               58.9s  | [Illustration]
+[11/20] ../data/gutenberg/12.txt     drama                 55.3s  | [Illustration]
+[12/20] ../data/gutenberg/13.txt     fiction               53.5s  | THE HUNTING OF THE SNARK
+[13/20] ../data/gutenberg/14.txt     history               53.9s  | THE WORLD FACTBOOK 1990
+[14/20] ../data/gutenberg/15.txt     fiction               45.8s  | MOBY-DICK;
+[15/20] ../data/gutenberg/16.txt     fiction              126.6s  | Peter Pan
+[16/20] ../data/gutenberg/17.txt     history               50.4s  | THE BOOK OF MORMON
+[17/20] ../data/gutenberg/18.txt     politics_economics    45.4s  | The Federalist Papers
+[18/20] ../data/gutenberg/19.txt     fiction              781.5s  | The Song of Hiawatha
+[19/20] ../data/gutenberg/20.txt     poetry               108.0s  | PARADISE LOST
+[20/20] ../data/gutenberg/21.txt     children              58.3s  | THREE HUNDRED
+
+Done in 1689s -> classifications.json
+Category counts:
+  history              7
+  fiction              5
+  politics_economics   3
+  drama                2
+  philosophy_religion  1
+  poetry               1
+  children             1

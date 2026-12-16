@@ -1,0 +1,44 @@
+5574 messages: 4459 train, 1115 test
+
+Priors: P(spam) = 0.1319   P(ham) = 0.8681
+Selected words (vocabulary): 1000
+
+P(word | class) for a few selected words:
+  word         P(w|spam)    P(w|ham)    ratio
+  free          0.014556    0.001040    14.00
+  win           0.004276    0.000195    21.93
+  call          0.022697    0.004116     5.51
+  txt           0.010937    0.000282    38.84
+  claim         0.007237    0.000022   334.07
+  prize         0.006826    0.000022   315.09
+  urgent        0.003865    0.000152    25.49
+  love          0.000411    0.003423     0.12
+  ok            0.000411    0.004982     0.08
+  home          0.000164    0.002795     0.06
+  lol           0.000082    0.001256     0.07
+
+Top 10 spam words: claim, prize, won, 150p, tone, 18, cs, guaranteed, £1, awarded
+Top 10 ham words:  gt, lt, he, lor, i'll, she, da, later, wat, said
+
+Predictions on a small set of new messages:
+  [spam] P(spam)=1.0000  P(ham)=0.0000  | Congratulations! You have won a FREE prize. Call now to claim your reward
+  [spam] P(spam)=1.0000  P(ham)=0.0000  | URGENT! Your mobile number has been selected for a £1000 cash award. Txt WIN to 80086
+  [ ham] P(spam)=0.0000  P(ham)=1.0000  | Hey, are we still meeting for lunch tomorrow?
+  [ ham] P(spam)=0.0000  P(ham)=1.0000  | Ok, I'll call you when I get home
+  [spam] P(spam)=1.0000  P(ham)=0.0000  | Free entry to win tickets, reply STOP to unsubscribe
+  [ ham] P(spam)=0.0000  P(ham)=1.0000  | Can you pick up some milk on the way back? Love you
+
+First 10 held-out test messages:
+  ok true=ham  pred=ham  P(spam)=0.0000 | Can you just come in for a sec? There's somebody here I want you to se
+  ok true=ham  pred=ham  P(spam)=0.0000 | Hey... Why dont we just go watch x men and have lunch... Haha 
+  ok true=ham  pred=ham  P(spam)=0.0000 | There generally isn't one. It's an uncountable noun - u in the diction
+  ok true=spam pred=spam P(spam)=1.0000 | Bored of speed dating? Try SPEEDCHAT, txt SPEEDCHAT to 80155, if you d
+  ok true=spam pred=spam P(spam)=1.0000 | Call 09094100151 to use ur mins! Calls cast 10p/min (mob vary). Servic
+  ok true=spam pred=spam P(spam)=0.9995 | TheMob>Hit the link to get a premium Pink Panther game, the new no. 1 
+  ok true=ham  pred=ham  P(spam)=0.0000 | You bad girl. I can still remember them
+  ok true=ham  pred=ham  P(spam)=0.0009 | Ü still attending da talks?
+  ok true=ham  pred=ham  P(spam)=0.0000 | Hmm. Shall i bring a bottle of wine to keep us amused? Just joking! I'
+  ok true=ham  pred=ham  P(spam)=0.0001 | 1) Go to write msg 2) Put on Dictionary mode 3)Cover the screen with h
+
+Test set (1115 messages): accuracy=0.9794  spam precision=0.9359  spam recall=0.9182
+Confusion: TP=146 FP=10 TN=946 FN=13
